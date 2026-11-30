@@ -19,12 +19,12 @@ let revealSection = () => {
     });
   } else {
     invites.forEach(invite => {
-      invite.addEventListener('mouseover', () => {
+      invite.addEventListener('mouseenter', () => {
         toggleImages(invite);
         invite.classList.toggle('active')
       });
   
-      invite.addEventListener('mouseout', () => {
+      invite.addEventListener('mouseleave', () => {
         toggleImages(invite);
         invite.classList.toggle('active')
       });
